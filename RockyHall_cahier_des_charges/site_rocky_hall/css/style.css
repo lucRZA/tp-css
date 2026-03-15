@@ -1,0 +1,192 @@
+@font-face {
+  font-family: "Almarai";
+  src: url("../fonts/Almarai.ttf");
+}
+
+@font-face {
+  font-family: "Akaya";
+  src: url("../fonts/Akaya Telivigala.ttf");
+}
+
+* {
+    box-sizing: border-box;
+}
+body {
+    min-width: 960px;
+    margin: 0;
+    font-family: Almarai, Tahoma, Geneva, sans-serif ;
+    font-size: 1.5;
+}
+.boite {
+    width: 960px;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+header{
+    width: 100%;
+    text-align: center;
+}
+
+header img {
+    width: 960px;
+}
+
+nav{
+    font-weight: bold;
+    background-color: #398378;
+    position: sticky;
+    top: 0px;
+}
+
+nav ul, footer ul {
+    list-style-type: none;
+    margin: 0px;
+    padding: 20px 0px;
+}
+nav li, footer li{
+    display: inline;
+    margin: 20px;
+    text-transform: uppercase;
+}
+nav a {
+    text-decoration: none;
+    color: #31C48D;
+}
+a:hover {
+    border-bottom: 5px solid #C9EFC7;
+}
+main{
+    text-align: center;
+    color: #505E67;
+    margin-bottom: 40px;
+}
+main h1{
+    font-family: 'Akaya', Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    font-size: 2.2em;
+    margin-top: 50px;
+    border-bottom: 1px dashed lightgray;
+}
+main img{
+    width: 70%;
+    padding: 2px;
+    border: 1px dotted lightgray;
+    border-top-right-radius: 50px ;
+    border-bottom-left-radius: 50px;
+}
+.consoRetour{
+    border: 2px lightgray outset;
+    width: 60%;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.consoRetour h1 {
+    font-size: 1.2em;
+    margin-top: 0px;
+    padding: 10px;
+}
+.consoRetour p{
+    padding-right:10px ;
+    padding-left: 10px;
+}
+.consoRetour h2{
+    font-size: 1em;
+    font-weight: normal;
+    font-style: italic;
+    text-align: right;
+    padding-right: 10px;
+    padding-top: 5px;
+    border: 1px dashed lightgrey;
+}
+.a-gauche{
+    margin-left: 15%;
+    text-align: left;
+    float: left;
+}
+.a-droite{
+    margin: 15%;
+    text-align: right;
+    float: right;
+}
+.clearfloat{
+    clear: both;
+}
+
+main table {
+  border: 1px solid lightgray;
+  margin: 0 auto;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+main table th, main table td {
+  padding: 20px;
+  border: 1px solid lightgray;
+}
+
+main table th {
+  background-color: #ADBFB8;
+  color: white;
+  font-size: 1em;
+}
+main table tr:nth-child(odd){
+    background-color: #C9EFC7;
+}
+footer{
+    text-align: center ;
+    color: white;
+    width: 100%;
+    background-color: #ADBFB8;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+}
+footer a:hover{
+    background-color: #31C48D;
+    text-decoration: underline double;
+}
+#envoiMail{
+    background-color: #ADBFB8;
+    text-align: center;
+    padding: 10px 30px;
+    border-radius: 5px;
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+}
+#envoimail a{
+    color: white;
+    text-decoration: none;
+}
+#resume-abbonnements{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+#resume-abonnements a{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+#resumeabonnements th{
+    background-color: #C9EFC7;
+    text-align: center;
+}
+#resume-abonnements tr:nth-child(even){
+    background-color: #C9EFC7;
+}
+#resume-abonnements caption{
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+#prix {
+    width: 10%;
+}
+
+#nom-prenom{
+    margin-bottom: 20px;
+}
